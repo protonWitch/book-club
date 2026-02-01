@@ -269,14 +269,24 @@
     "member": "Rylei",
     "id": 27
   },
-   {
+  {
     "image": "Covers/CinemaSpec.jpg",
     "title": "Cinema Speculation",
     "author": "Quentin Tarantino",
     "pages": 370,
     "meetingDate": "01/29/2026",
-    "isCurrent": 1,
+    "isCurrent": 0,
     "member": "Shannon",
     "id": 28
+  },
+  {
+    "image": "Covers/NeverWhistle.jpg",
+    "title": "Never Whistle at Night",
+    "author": "Various Authors",
+    "pages": 400,
+    "meetingDate": "03/06/2026",
+    "isCurrent": 1,
+    "member": "Kevin",
+    "id": 29
   }
 ]
