@@ -285,8 +285,18 @@
     "author": "Various Authors",
     "pages": 400,
     "meetingDate": "03/06/2026",
-    "isCurrent": 1,
+    "isCurrent": 0,
     "member": "Kevin",
     "id": 29
+  },
+  {
+    "image": "Covers/TheWinterKing.jpg",
+    "title": "The Winter King",
+    "author": "Bernard Cornwell",
+    "pages": 446,
+    "meetingDate": "02/05/2027",
+    "isCurrent": 0,
+    "member": "Peter",
+    "id": 30
   }
 ]
